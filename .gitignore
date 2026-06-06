@@ -1,0 +1,13 @@
+# Database
+data.db
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Static (deprecated - HTMLs are self-contained now)
+static/
